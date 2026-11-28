@@ -1,0 +1,44 @@
+# Environnements et dépendances
+.venv/
+site/node_modules/
+
+# Sorties de build du site
+site/dist/
+site/*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# LaTeX (fichiers temporaires ; rapport.tex et rapport.pdf restent suivis)
+rapport/*.aux
+rapport/*.log
+rapport/*.out
+rapport/*.toc
+rapport/*.fls
+rapport/*.fdb_latexmk
+rapport/*.synctex.gz
+
+# Éditeurs et système
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.tmp
+
+# Variables locales / secrets
+.env
+.env.*
+
+# Option : décommenter pour ne pas versionner les données brutes (11 Mo, retéléchargeables avec scripts/fetch_*.py)
+raw/ohss/
+raw/undesa/
+raw/worldbank/
+
+# Rapport : conservé en local, non publié sur GitHub
+rapport/
+
+# Cahier des charges : conservé en local, non publié sur GitHub
+cahier-des-charges-projet1.pdf
